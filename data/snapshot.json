@@ -1,14 +1,21 @@
 {
- "fetchedAt": "2026-11-25T01:26:20+00:00",
- "leaderboardUpdated": "November 24, 2026",
+ "fetchedAt": "2026-12-03T17:23:29+00:00",
+ "leaderboardUpdated": "December 3, 2026",
  "leaderboardUrl": "https://www.vulture.com/static/leaderboard/production/cmuec30my000h3b7egrtm2p6h.json",
- "totalTeams": 30836,
- "topScore": 873,
+ "totalTeams": 30953,
+ "topScore": 1367,
  "fitMismatches": 0,
  "recap": [
-  "The AARP Movies for Grownups Awards announced its nominations on Monday, and look who’s finally showed up to the MFL party: Christopher Nolan and <em>The Odyssey</em>. The summer blockbuster is ineligible for box-office points this season, but the outlook for its awards chances is very good. The M4Gs (Movies for Grownups, of course) reflected that, handing it five nominations, including Best Movie for Grownups, Best Director, Best Ensemble, and acting nominations for Matt Damon and John Leguizamo. That was good for 30 points; not a patch on <em>The Hunger Games:Sunrise on the Reaping</em>’<em>s</em> 200-point box-office haul this week, but those 30 points are just the beginning."
+  "Welcome to Precursor Week at the Vulture Movies Fantasy League, or as I’ve been referring to it, the Precursorpocalypse. Between this past Monday night’s Gotham Awards ceremony and next Monday’s Golden Globe nominations, the MFL will have accumulated points from seven different awards groups, bestowed upon more than 50 movies. And that’s aside from box-office points, which continue to roll in. <em>The Hunger Games</em> remains the big winner at the multiplexes, but with the wins and nominations announced this week, movies like <em>The Invite</em>, <em>Possible Love</em>, and and <em>Your Mother Your Mother Your Mother</em> are marching up the leaderboard as well."
  ],
  "articles": [
+  {
+   "url": "https://www.vulture.com/article/awards-race-update-gothams-independent-spirit.html",
+   "title": "Welcome to the Precursorpocalypse",
+   "date": "Dec. 3, 2026",
+   "teaser": "The awards race is well underway.",
+   "newsletter": false
+  },
   {
    "url": "https://www.vulture.com/article/movies-fantasy-league-draft-guide.html",
    "title": "Every Film You Can Draft in the 2026–27 Movies Fantasy League",
@@ -135,123 +142,78 @@
    "date": "Sept. 15, 2026",
    "teaser": "It’s never too late to compete directly against your friends in a dedicated mini-league.",
    "newsletter": false
-  },
-  {
-   "url": "https://www.vulture.com/article/venice-wrap-up-woman-unknown-mfl-newsletter.html",
-   "title": "Venice Wrap-Up: <em>Woman Unknown</em> Enters the Oscar Race",
-   "date": "Sept. 15, 2026",
-   "teaser": "Venice was a showcase for career-best performances — the Best Actor race is heating up.",
-   "newsletter": true,
-   "body": [
-    {
-     "tag": "p",
-     "html": "<em>We’re just a few weeks out from the start of scoring for this season of the </em><a href=\"https://www.vulture.com/movies-league/\"><em>Movies Fantasy League</em></a> <em>on October 2. If this Venice dispatch helped you lock in your choices, you can submit your roster now.</em>"
-    },
-    {
-     "tag": "p",
-     "html": "If you were waiting for the Venice Film Festival to give a preview of what awards season will look like, what you got was a mixed bag. This was certainly true at Saturday night’s awards presentation, when the prestigious Golden Lion went to the Danish/Swedish/Latvian film <em>Woman Unknown</em>. The film, directed by May el-Toukhy, is set in Denmark in the aftermath of World War II, as a maid prepares to marry her former employer. Mathilde Arcel also won the festival’s Best Actress award for her portrayal of the main character. Vulture’s Bilge Ebiri called it a “<a href=\"https://www.vulture.com/article/woman-unknown-movie-review.html\">masterful film</a>,” and its victory in Venice means it is now automatically qualified for the pool of films eligible for the Best International Feature Award at the Oscars."
-    },
-    {
-     "tag": "p",
-     "html": "Still, <em>Woman Unknown</em> is not the kind of Golden Lion winner that will set the course of the rest of awards season, as has happened with films like <a href=\"https://www.vulture.com/2018/03/why-did-the-shape-of-water-win-best-picture.html\"><em>The Shape of Water</em></a>, <a href=\"https://www.vulture.com/2019/09/venice-film-festival-joker-roman-polanski-take-top-prizes.html\"><em>Joker</em></a>, and <a href=\"https://www.vulture.com/2023/09/venice-international-film-festival-full-winners-list.html\"><em>Poor Things</em></a>. But as we learned with <em>The Brutalist</em> two years ago, a Venice premiere can make a big splash in the awards race even without winning the top prize. Such was the case with <a href=\"https://www.vulture.com/article/wild-horse-nine-gives-john-malkovich-the-role-of-his-career.html\"><em>Wild Horse Nine</em></a>, director Martin McDonagh’s follow-up to his pair of Best Picture nominees, <a href=\"https://www.vulture.com/2018/01/three-billboards-outside-ebbing-missouri-best-picture-win.html\"><em>Three Billboards Outside Ebbing, Missouri</em></a> and <a href=\"https://www.vulture.com/2022/10/oscar-futures-can-banshees-banter-its-way-to-a-trophy.html\"><em>The Banshees of Inisherin</em></a>. John Malkovich won for Best Actor, and, combined with the raves he received when the movie premiered at Telluride days later, he’s firmly established near the very top of the Oscars race."
-    },
-    {
-     "tag": "p",
-     "html": "The festival’s Grand Jury Prize — essentially second place — went to director Lee Chang-dong’s <em>Possible Love</em>. It’s his first movie since 2018’s <a href=\"https://www.vulture.com/2018/10/steven-yeun-burning-review.html\"><em>Burning</em></a> was a huge festival favorite, and while that movie was not able to turn that enthusiasm into an Oscars run, there can be a cumulative effect of having a second straight triumph at the major festivals. <a href=\"https://www.vulture.com/article/the-best-film-at-venice-film-fest-2026-is-possible-love.html\">Bilge Ebiri wrote</a> that the film “might be the most powerful, political, hypnotic film of [Lee’s] career.” It has been selected as South Korea’s submission to the Best International Feature Oscar race, so you can look to those Academy shortlists in December with some justified hope that <em>Possible Love</em> will make it."
-    },
-    {
-     "tag": "p",
-     "html": "But the film that made the biggest waves at Venice was undoubtedly the documentary <a href=\"https://www.vulture.com/article/review-naza-is-one-of-the-most-important-films-of-our-time.html\"><em>NAZA</em></a>. A late entrant into the Venice lineup (and also the New York Film Festival’s later this month), <em>NAZA</em> is the latest film from directors Yuval Abraham and Rachel Szor, two of the directors on the searing 2024 doc <a href=\"https://www.vulture.com/article/review-will-no-other-land-make-it-to-theaters-in-america.html\"><em>No Other Land</em></a>. That film, which depicted the forced displacement of a Palestinian community in the West Bank, won the Best Documentary Feature Oscar. With <em>NAZA</em>, Abraham and Szor directly interview 24 Israeli intelligence officers, under cover of anonymity, to get them to describe the planning and execution of the systemic killings of civilians in Gaza. Ebiri called the film a “bombshell,” and the response to the film out of Venice was nothing short of awed. Say what you will about the utility of measuring films by the length of their standing ovations, but the reported<a href=\"https://www.vulture.com/article/naza-breaks-venices-standing-o-meter.html\"> 25 minutes of standing applause</a> at Venice does seem to reflect just how much <em>NAZA</em> has towered over all the other films in discussion along the canals."
-    },
-    {
-     "tag": "p",
-     "html": "Of the other films in competition, Danny Boyle’s <em>Ink </em>— about the transformation of the Rupert Murdoch–owned <em>Sun</em> newspaper in London into the beacon for tabloid extremity it is today — drew mostly positive responses as the festival’s opening-night film. It’s a Netflix release and will likely be one of the platform’s top films to push for awards. (The streamer recently announced it will be reporting box office grosses for its upcoming slate of theatrical releases, which means <em>Ink </em>will be one of the first Netflix movies to get public box office numbers.)"
-    },
-    {
-     "tag": "p",
-     "html": "Werner Herzog’s <a href=\"https://www.vulture.com/article/review-bucking-fastard-is-nucking-futs.html\"><em>Bucking Fastard</em></a>, starring Rooney and Kate Mara as preternaturally close twins, drew reactions that ranged from delighted appreciation to pure bewilderment. The film doesn’t have American distribution yet, though, so it’s still TBD on whether it’s entering the awards race this year."
-    },
-    {
-     "tag": "p",
-     "html": "Robert Pattinson’s performance as <em>To Catch a Predator</em> host Chris Hansen in director Lance Oppenheim’s <a href=\"https://www.vulture.com/article/primetime-review-only-robert-pattinson-could-pull-this-off.html\"><em>Primetime</em></a> was widely praised, though the film itself was more divisive. And now that <em>You Can See Everything</em>, the film that Oppenheim co-directed with Nathan Fielder, has become the top talk of the festival circuit, <em>Primetime</em> is starting to look a bit more like a backbencher."
-    },
-    {
-     "tag": "p",
-     "html": "It was worse news for Javier Bardem and Penélope Cruz, the real-life married Oscar winners whose new film <em>Bunker</em> got savaged by the critics in Venice. The film’s director, Florian Zeller, has perhaps exhausted the goodwill afforded to him after the Oscar-winning run for 2020’s <em>The Father</em>. The follow-up film, <em>The Son</em>, flopped hard in 2022. And now <em>Bunker</em>, about a prestigious architect (Bardem) who is tasked with building a doomsday bunker for a corrupt billionaire, which Ebiri called “<a href=\"https://www.vulture.com/article/review-bunker-is-a-crushing-disappointment.html\">a cliché-riddled bit of tedium</a>,” stands at a lowly 50 on the Metacritic scale. Bardem and Cruz should still be fine, considering she’s in two other Oscar contenders (<em>La Bola Negra</em> and <em>The Invite</em>), and he’s in <em>Dune: Part Three</em>. They may be the only ones who survive the doomsday of <em>Bunker</em>."
-    }
-   ]
   }
  ],
  "members": {
   "Rob Pattinson Freaky Little Accents": {
    "team": "Rob Pattinson Freaky Little Accents",
    "league": "dc movie club",
-   "score": 510,
-   "rank": 2535,
+   "score": 909,
+   "rank": 1594,
    "roster": [
     {
      "title": "The Odyssey",
-     "points": 30
+     "points": 55
     },
     {
      "title": "The Hunger Games: Sunrise on the Reaping",
-     "points": 200
+     "points": 401
     },
     {
      "title": "Elsinore",
-     "points": 30
+     "points": 46
     },
     {
      "title": "Club Kid",
-     "points": 28
+     "points": 91
     },
     {
      "title": "Coyote vs. ACME",
-     "points": 0
+     "points": 10
     },
     {
      "title": "You Can See Everything",
-     "points": 178
+     "points": 221
     },
     {
      "title": "The Only Living Pickpocket in New York",
-     "points": 34
+     "points": 70
     },
     {
      "title": "Backrooms",
-     "points": 10
+     "points": 15
     }
    ]
   },
   "Other Mommy Can See Everything": {
    "team": "Other Mommy Can See Everything",
    "league": "dc movie club",
-   "score": 433,
-   "rank": 5583,
+   "score": 615,
+   "rank": 9968,
    "roster": [
     {
      "title": "The Odyssey",
-     "points": 30
+     "points": 55
     },
     {
      "title": "La Bola Negra",
-     "points": 49
+     "points": 79
     },
     {
      "title": "Wild Horse Nine",
-     "points": 72
+     "points": 145
     },
     {
      "title": "You Can See Everything",
-     "points": 178
+     "points": 221
     },
     {
      "title": "Other Mommy",
-     "points": 104
+     "points": 105
     },
     {
      "title": "American Doctor",
-     "points": 0
+     "points": 10
     },
     {
      "title": "Jane Elliott Against the World",
@@ -263,15 +225,55 @@
     }
    ]
   },
+  "BuiltFjordTough": {
+   "team": "BuiltFjordTough",
+   "league": "dc movie club",
+   "score": 599,
+   "rank": 10666,
+   "roster": [
+    {
+     "title": "The Debut",
+     "points": 100
+    },
+    {
+     "title": "Wild Horse Nine",
+     "points": 145
+    },
+    {
+     "title": "Elsinore",
+     "points": 46
+    },
+    {
+     "title": "I Play Rocky",
+     "points": 62
+    },
+    {
+     "title": "All of a Sudden",
+     "points": 70
+    },
+    {
+     "title": "Possible Love",
+     "points": 100
+    },
+    {
+     "title": "Klara and the Sun",
+     "points": 1
+    },
+    {
+     "title": "Minotaur",
+     "points": 75
+    }
+   ]
+  },
   "Ya Odyssey These Movies": {
    "team": "Ya Odyssey These Movies",
    "league": "dc movie club",
-   "score": 365,
-   "rank": 9966,
+   "score": 440,
+   "rank": 18001,
    "roster": [
     {
      "title": "The Odyssey",
-     "points": 30
+     "points": 55
     },
     {
      "title": "Behemoth!",
@@ -283,63 +285,23 @@
     },
     {
      "title": "Backrooms",
-     "points": 10
+     "points": 15
     },
     {
      "title": "Other Mommy",
-     "points": 104
+     "points": 105
     },
     {
      "title": "How to Rob a Bank",
-     "points": 8
+     "points": 9
     },
     {
      "title": "You Can See Everything",
-     "points": 178
+     "points": 221
     },
     {
      "title": "Madden",
      "points": 0
-    }
-   ]
-  },
-  "BuiltFjordTough": {
-   "team": "BuiltFjordTough",
-   "league": "dc movie club",
-   "score": 308,
-   "rank": 14259,
-   "roster": [
-    {
-     "title": "The Debut",
-     "points": 45
-    },
-    {
-     "title": "Wild Horse Nine",
-     "points": 72
-    },
-    {
-     "title": "Elsinore",
-     "points": 30
-    },
-    {
-     "title": "I Play Rocky",
-     "points": 25
-    },
-    {
-     "title": "All of a Sudden",
-     "points": 55
-    },
-    {
-     "title": "Possible Love",
-     "points": 40
-    },
-    {
-     "title": "Klara and the Sun",
-     "points": 1
-    },
-    {
-     "title": "Minotaur",
-     "points": 40
     }
    ]
   }
@@ -348,24 +310,24 @@
   {
    "team": "Vanessa Baker",
    "league": "dc movie club",
-   "score": 559,
-   "rank": 1393,
+   "score": 926,
+   "rank": 1400,
    "roster": [
     {
      "title": "The Odyssey",
-     "points": 30
+     "points": 55
     },
     {
      "title": "La Bola Negra",
-     "points": 49
+     "points": 79
     },
     {
      "title": "The Hunger Games: Sunrise on the Reaping",
-     "points": 200
+     "points": 401
     },
     {
      "title": "Your Mother, Your Mother, Your Mother",
-     "points": 40
+     "points": 150
     },
     {
      "title": "Verity",
@@ -377,7 +339,7 @@
     },
     {
      "title": "Other Mommy",
-     "points": 104
+     "points": 105
     },
     {
      "title": "Musk",
@@ -386,10 +348,50 @@
    ]
   },
   {
+   "team": "Rob Pattinson Freaky Little Accents",
+   "league": "dc movie club",
+   "score": 909,
+   "rank": 1594,
+   "roster": [
+    {
+     "title": "The Odyssey",
+     "points": 55
+    },
+    {
+     "title": "The Hunger Games: Sunrise on the Reaping",
+     "points": 401
+    },
+    {
+     "title": "Elsinore",
+     "points": 46
+    },
+    {
+     "title": "Club Kid",
+     "points": 91
+    },
+    {
+     "title": "Coyote vs. ACME",
+     "points": 10
+    },
+    {
+     "title": "You Can See Everything",
+     "points": 221
+    },
+    {
+     "title": "The Only Living Pickpocket in New York",
+     "points": 70
+    },
+    {
+     "title": "Backrooms",
+     "points": 15
+    }
+   ]
+  },
+  {
    "team": "bone temple dweller",
    "league": "dc movie club",
-   "score": 512,
-   "rank": 2480,
+   "score": 906,
+   "rank": 1641,
    "roster": [
     {
      "title": "Dune: Part Three",
@@ -397,7 +399,7 @@
     },
     {
      "title": "Minotaur",
-     "points": 40
+     "points": 75
     },
     {
      "title": "Jumanji: Open World",
@@ -409,11 +411,11 @@
     },
     {
      "title": "Club Kid",
-     "points": 28
+     "points": 91
     },
     {
      "title": "The Invite",
-     "points": 75
+     "points": 170
     },
     {
      "title": "Sense and Sensibility",
@@ -421,83 +423,43 @@
     },
     {
      "title": "The Hunger Games: Sunrise on the Reaping",
-     "points": 200
-    }
-   ]
-  },
-  {
-   "team": "Rob Pattinson Freaky Little Accents",
-   "league": "dc movie club",
-   "score": 510,
-   "rank": 2535,
-   "roster": [
-    {
-     "title": "The Odyssey",
-     "points": 30
-    },
-    {
-     "title": "The Hunger Games: Sunrise on the Reaping",
-     "points": 200
-    },
-    {
-     "title": "Elsinore",
-     "points": 30
-    },
-    {
-     "title": "Club Kid",
-     "points": 28
-    },
-    {
-     "title": "Coyote vs. ACME",
-     "points": 0
-    },
-    {
-     "title": "You Can See Everything",
-     "points": 178
-    },
-    {
-     "title": "The Only Living Pickpocket in New York",
-     "points": 34
-    },
-    {
-     "title": "Backrooms",
-     "points": 10
+     "points": 401
     }
    ]
   },
   {
    "team": "Sandeep",
    "league": "dc movie club",
-   "score": 449,
-   "rank": 4745,
+   "score": 775,
+   "rank": 4048,
    "roster": [
     {
      "title": "La Bola Negra",
-     "points": 49
+     "points": 79
     },
     {
      "title": "You Can See Everything",
-     "points": 178
+     "points": 221
     },
     {
      "title": "The Invite",
-     "points": 75
+     "points": 170
     },
     {
      "title": "The Odyssey",
-     "points": 30
+     "points": 55
     },
     {
      "title": "The History of Concrete",
-     "points": 0
+     "points": 10
     },
     {
      "title": "Your Mother, Your Mother, Your Mother",
-     "points": 40
+     "points": 150
     },
     {
      "title": "Wildwood",
-     "points": 77
+     "points": 90
     },
     {
      "title": "Hoppers",
@@ -508,32 +470,32 @@
   {
    "team": "Other Mommy Can See Everything",
    "league": "dc movie club",
-   "score": 433,
-   "rank": 5583,
+   "score": 615,
+   "rank": 9968,
    "roster": [
     {
      "title": "The Odyssey",
-     "points": 30
+     "points": 55
     },
     {
      "title": "La Bola Negra",
-     "points": 49
+     "points": 79
     },
     {
      "title": "Wild Horse Nine",
-     "points": 72
+     "points": 145
     },
     {
      "title": "You Can See Everything",
-     "points": 178
+     "points": 221
     },
     {
      "title": "Other Mommy",
-     "points": 104
+     "points": 105
     },
     {
      "title": "American Doctor",
-     "points": 0
+     "points": 10
     },
     {
      "title": "Jane Elliott Against the World",
@@ -546,50 +508,50 @@
    ]
   },
   {
-   "team": "Ya Odyssey These Movies",
+   "team": "BuiltFjordTough",
    "league": "dc movie club",
-   "score": 365,
-   "rank": 9966,
+   "score": 599,
+   "rank": 10666,
    "roster": [
     {
-     "title": "The Odyssey",
-     "points": 30
+     "title": "The Debut",
+     "points": 100
     },
     {
-     "title": "Behemoth!",
-     "points": 5
+     "title": "Wild Horse Nine",
+     "points": 145
     },
     {
-     "title": "Fatherland",
-     "points": 30
+     "title": "Elsinore",
+     "points": 46
     },
     {
-     "title": "Backrooms",
-     "points": 10
+     "title": "I Play Rocky",
+     "points": 62
     },
     {
-     "title": "Other Mommy",
-     "points": 104
+     "title": "All of a Sudden",
+     "points": 70
     },
     {
-     "title": "How to Rob a Bank",
-     "points": 8
+     "title": "Possible Love",
+     "points": 100
     },
     {
-     "title": "You Can See Everything",
-     "points": 178
+     "title": "Klara and the Sun",
+     "points": 1
     },
     {
-     "title": "Madden",
-     "points": 0
+     "title": "Minotaur",
+     "points": 75
     }
    ]
   },
   {
    "team": "anthony",
    "league": "dc movie club",
-   "score": 350,
-   "rank": 11097,
+   "score": 506,
+   "rank": 14949,
    "roster": [
     {
      "title": "Digger",
@@ -601,11 +563,11 @@
     },
     {
      "title": "Obsession",
-     "points": 10
+     "points": 45
     },
     {
      "title": "Josephine",
-     "points": 40
+     "points": 115
     },
     {
      "title": "Hoppers",
@@ -617,67 +579,67 @@
     },
     {
      "title": "Godzilla Minus Zero",
-     "points": 99
+     "points": 102
     },
     {
      "title": "You Can See Everything",
-     "points": 178
+     "points": 221
     }
    ]
   },
   {
-   "team": "BuiltFjordTough",
+   "team": "amckay16",
    "league": "dc movie club",
-   "score": 308,
-   "rank": 14259,
+   "score": 495,
+   "rank": 15470,
    "roster": [
     {
-     "title": "The Debut",
+     "title": "Werwulf",
+     "points": 0
+    },
+    {
+     "title": "Dune: Part Three",
+     "points": 0
+    },
+    {
+     "title": "Obsession",
      "points": 45
     },
     {
-     "title": "Wild Horse Nine",
-     "points": 72
+     "title": "The Hunger Games: Sunrise on the Reaping",
+     "points": 401
     },
     {
-     "title": "Elsinore",
-     "points": 30
+     "title": "Wicker",
+     "points": 39
     },
     {
-     "title": "I Play Rocky",
-     "points": 25
+     "title": "Spider-Man: Brand New Day",
+     "points": 0
     },
     {
-     "title": "All of a Sudden",
-     "points": 55
+     "title": "28 Years Later: The Bone Temple",
+     "points": 0
     },
     {
-     "title": "Possible Love",
-     "points": 40
-    },
-    {
-     "title": "Klara and the Sun",
-     "points": 1
-    },
-    {
-     "title": "Minotaur",
-     "points": 40
+     "title": "The History of Concrete",
+     "points": 10
     }
    ]
   },
   {
    "team": "Bina",
    "league": "dc movie club",
-   "score": 251,
-   "rank": 18184,
+   "score": 489,
+   "rank": 15792,
    "roster": [
     {
      "title": "Project Hail Mary",
-     "points": 10
+     "points": 50
     },
     {
      "title": "Obsession",
-     "points": 10
+     "points": 45
     },
     {
      "title": "Sense and Sensibility",
@@ -685,15 +647,15 @@
     },
     {
      "title": "The Invite",
-     "points": 75
+     "points": 170
     },
     {
      "title": "Teenage Sex and Death at Camp Miasma",
-     "points": 45
+     "points": 100
     },
     {
      "title": "Wildwood",
-     "points": 77
+     "points": 90
     },
     {
      "title": "I Love Boosters",
@@ -706,41 +668,41 @@
    ]
   },
   {
-   "team": "amckay16",
+   "team": "Ya Odyssey These Movies",
    "league": "dc movie club",
-   "score": 234,
-   "rank": 19538,
+   "score": 440,
+   "rank": 18001,
    "roster": [
     {
-     "title": "Werwulf",
-     "points": 0
+     "title": "The Odyssey",
+     "points": 55
     },
     {
-     "title": "Dune: Part Three",
-     "points": 0
+     "title": "Behemoth!",
+     "points": 5
     },
     {
-     "title": "Obsession",
-     "points": 10
+     "title": "Fatherland",
+     "points": 30
     },
     {
-     "title": "The Hunger Games: Sunrise on the Reaping",
-     "points": 200
+     "title": "Backrooms",
+     "points": 15
     },
     {
-     "title": "Wicker",
-     "points": 24
+     "title": "Other Mommy",
+     "points": 105
     },
     {
-     "title": "Spider-Man: Brand New Day",
-     "points": 0
+     "title": "How to Rob a Bank",
+     "points": 9
     },
     {
-     "title": "28 Years Later: The Bone Temple",
-     "points": 0
+     "title": "You Can See Everything",
+     "points": 221
     },
     {
-     "title": "The History of Concrete",
+     "title": "Madden",
      "points": 0
     }
    ]
@@ -749,7 +711,7 @@
  "movies": {
   "14th": {
    "points": 0,
-   "drafted": 1799
+   "drafted": 1800
   },
   "28 Years Later: The Bone Temple": {
    "points": 0,
@@ -760,16 +722,16 @@
    "drafted": 52
   },
   "A Fox Under a Pink Moon": {
-   "points": 10,
+   "points": 25,
    "drafted": 705
   },
   "A Long Winter": {
    "points": 0,
-   "drafted": 406
+   "drafted": 418
   },
   "A Statement": {
-   "points": 0,
-   "drafted": 553
+   "points": 5,
+   "drafted": 584
   },
   "A Talent for Murder": {
    "points": 6,
@@ -777,22 +739,22 @@
   },
   "Above the Below": {
    "points": 0,
-   "drafted": 278
+   "drafted": 293
   },
   "Ali G: Who Iz I?": {
    "points": 0,
    "drafted": 395
   },
   "All of a Sudden": {
-   "points": 55,
+   "points": 70,
    "drafted": 815
   },
   "Alpha Gang": {
    "points": 0,
-   "drafted": 254
+   "drafted": 263
   },
   "American Doctor": {
-   "points": 0,
+   "points": 10,
    "drafted": 1140
   },
   "André Is an Idiot": {
@@ -808,19 +770,19 @@
    "drafted": 1817
   },
   "Atonement": {
-   "points": 0,
+   "points": 30,
    "drafted": 127
   },
   "Avengers: Doomsday": {
    "points": 0,
-   "drafted": 8050
+   "drafted": 8150
   },
   "Backrooms": {
-   "points": 10,
+   "points": 15,
    "drafted": 1500
   },
   "Bedford Park": {
-   "points": 0,
+   "points": 25,
    "drafted": 79
   },
   "Behemoth!": {
@@ -828,7 +790,7 @@
    "drafted": 1396
   },
   "Being Heumann": {
-   "points": 15,
+   "points": 30,
    "drafted": 927
   },
   "Bitter Christmas": {
@@ -836,12 +798,12 @@
    "drafted": 345
   },
   "Blue Heron": {
-   "points": 20,
+   "points": 45,
    "drafted": 1458
   },
   "Bucking Fastard": {
    "points": 0,
-   "drafted": 1188
+   "drafted": 1216
   },
   "Buddy": {
    "points": 0,
@@ -849,7 +811,7 @@
   },
   "Bunker": {
    "points": 0,
-   "drafted": 465
+   "drafted": 502
   },
   "By Any Means": {
    "points": 0,
@@ -864,11 +826,11 @@
    "drafted": 135
   },
   "Clarissa": {
-   "points": 55,
+   "points": 75,
    "drafted": 386
   },
   "Clayface": {
-   "points": 111,
+   "points": 112,
    "drafted": 2913
   },
   "Cliffhanger": {
@@ -877,14 +839,14 @@
   },
   "Closing Night": {
    "points": 0,
-   "drafted": 389
+   "drafted": 409
   },
   "Closure": {
    "points": 10,
    "drafted": 491
   },
   "Club Kid": {
-   "points": 28,
+   "points": 91,
    "drafted": 4906
   },
   "Couture": {
@@ -893,10 +855,10 @@
   },
   "Coward": {
    "points": 0,
-   "drafted": 457
+   "drafted": 477
   },
   "Coyote vs. ACME": {
-   "points": 0,
+   "points": 10,
    "drafted": 1913
   },
   "Crawlers": {
@@ -916,19 +878,19 @@
    "drafted": 221
   },
   "Drummer Boy": {
-   "points": 18,
+   "points": 20,
    "drafted": 180
   },
   "Dune: Part Three": {
    "points": 0,
-   "drafted": 11040
+   "drafted": 11145
   },
   "Ebenezer: A Christmas Carol": {
-   "points": 62,
+   "points": 77,
    "drafted": 819
   },
   "Elsinore": {
-   "points": 30,
+   "points": 46,
    "drafted": 2419
   },
   "Everest: The Other Side": {
@@ -945,19 +907,19 @@
   },
   "Famous": {
    "points": 0,
-   "drafted": 61
+   "drafted": 74
   },
   "Fatherland": {
    "points": 30,
    "drafted": 1712
   },
   "Fjord": {
-   "points": 1,
+   "points": 6,
    "drafted": 3010
   },
   "Focker-in-Law": {
-   "points": 0,
-   "drafted": 2190
+   "points": 49,
+   "drafted": 2193
   },
   "Forgotten Island": {
    "points": 0,
@@ -984,11 +946,11 @@
    "drafted": 143
   },
   "Ghost Soldier": {
-   "points": 12,
+   "points": 14,
    "drafted": 88
   },
   "Godzilla Minus Zero": {
-   "points": 99,
+   "points": 102,
    "drafted": 4852
   },
   "Good Luck. Have Fun, Don't Die": {
@@ -996,7 +958,7 @@
    "drafted": 147
   },
   "Heart of the Beast": {
-   "points": 0,
+   "points": 15,
    "drafted": 100
   },
   "Heartland": {
@@ -1008,12 +970,12 @@
    "drafted": 48
   },
   "Hershey": {
-   "points": 0,
-   "drafted": 1025
+   "points": 7,
+   "drafted": 1026
   },
   "Hexed": {
-   "points": 0,
-   "drafted": 1219
+   "points": 42,
+   "drafted": 1222
   },
   "Hokum": {
    "points": 0,
@@ -1032,7 +994,7 @@
    "drafted": 149
   },
   "How to Rob a Bank": {
-   "points": 8,
+   "points": 9,
    "drafted": 1369
   },
   "I Love Boosters": {
@@ -1040,7 +1002,7 @@
    "drafted": 723
   },
   "I Play Rocky": {
-   "points": 25,
+   "points": 62,
    "drafted": 6134
   },
   "I Swear": {
@@ -1056,16 +1018,16 @@
    "drafted": 101
   },
   "In Waves": {
-   "points": 0,
-   "drafted": 223
+   "points": 10,
+   "drafted": 224
   },
   "In the Grey": {
    "points": 0,
    "drafted": 15
   },
   "Ink": {
-   "points": 0,
-   "drafted": 659
+   "points": 15,
+   "drafted": 683
   },
   "Insidious: Out of the Further": {
    "points": 0,
@@ -1073,10 +1035,10 @@
   },
   "Iron Boy": {
    "points": 0,
-   "drafted": 797
+   "drafted": 820
   },
   "Is God Is": {
-   "points": 10,
+   "points": 35,
    "drafted": 218
   },
   "Jane Elliott Against the World": {
@@ -1088,27 +1050,27 @@
    "drafted": 345
   },
   "Josephine": {
-   "points": 40,
+   "points": 115,
    "drafted": 889
   },
   "Jumanji: Open World": {
    "points": 0,
-   "drafted": 4214
+   "drafted": 4289
   },
   "Klara and the Sun": {
    "points": 1,
    "drafted": 1588
   },
   "La Bola Negra": {
-   "points": 49,
+   "points": 79,
    "drafted": 8021
   },
   "La Gradiva": {
-   "points": 40,
+   "points": 70,
    "drafted": 290
   },
   "Late Fame": {
-   "points": 0,
+   "points": 25,
    "drafted": 404
   },
   "Lee Cronin's The Mummy": {
@@ -1121,7 +1083,7 @@
   },
   "Look Back": {
    "points": 0,
-   "drafted": 708
+   "drafted": 721
   },
   "Lorne": {
    "points": 0,
@@ -1148,11 +1110,11 @@
    "drafted": 241
   },
   "Michael": {
-   "points": 20,
+   "points": 35,
    "drafted": 682
   },
   "Mile End Kicks": {
-   "points": 0,
+   "points": 10,
    "drafted": 38
   },
   "Minions & Monsters": {
@@ -1160,11 +1122,11 @@
    "drafted": 517
   },
   "Minotaur": {
-   "points": 40,
+   "points": 75,
    "drafted": 1261
   },
   "Misty Green": {
-   "points": 5,
+   "points": 20,
    "drafted": 296
   },
   "Moana": {
@@ -1177,7 +1139,7 @@
   },
   "Mr. Irrelevant: The John Tuggle Story": {
    "points": 0,
-   "drafted": 597
+   "drafted": 619
   },
   "Musk": {
    "points": 0,
@@ -1192,7 +1154,7 @@
    "drafted": 340
   },
   "NAZA": {
-   "points": 11,
+   "points": 26,
    "drafted": 3102
   },
   "Normal": {
@@ -1204,7 +1166,7 @@
    "drafted": 304
   },
   "Obsession": {
-   "points": 10,
+   "points": 45,
    "drafted": 4976
   },
   "Omaha": {
@@ -1212,7 +1174,7 @@
    "drafted": 102
   },
   "Once Upon a Time in Harlem": {
-   "points": 10,
+   "points": 35,
    "drafted": 4590
   },
   "One Night Only": {
@@ -1220,7 +1182,7 @@
    "drafted": 64
   },
   "One in a Million": {
-   "points": 0,
+   "points": 10,
    "drafted": 279
   },
   "Onslaught": {
@@ -1229,14 +1191,14 @@
   },
   "Onwards and Sideways": {
    "points": 0,
-   "drafted": 79
+   "drafted": 82
   },
   "Other Mommy": {
-   "points": 104,
+   "points": 105,
    "drafted": 2037
   },
   "Paper Tiger": {
-   "points": 40,
+   "points": 78,
    "drafted": 2703
   },
   "Paw Patrol: The Dino Movie": {
@@ -1252,7 +1214,7 @@
    "drafted": 596
   },
   "Possible Love": {
-   "points": 40,
+   "points": 100,
    "drafted": 1379
   },
   "Power Ballad": {
@@ -1269,31 +1231,31 @@
   },
   "Prima Facie": {
    "points": 0,
-   "drafted": 277
+   "drafted": 288
   },
   "Primetime": {
-   "points": 40,
+   "points": 55,
    "drafted": 2862
   },
   "Project Hail Mary": {
-   "points": 10,
+   "points": 50,
    "drafted": 1938
   },
   "Queen at Sea": {
-   "points": 15,
+   "points": 130,
    "drafted": 83
   },
   "Ramayana": {
-   "points": 38,
+   "points": 41,
    "drafted": 557
   },
   "Ray Gunn": {
    "points": 0,
-   "drafted": 2172
+   "drafted": 2220
   },
   "Rehearsals for a Revolution": {
-   "points": 0,
-   "drafted": 1033
+   "points": 10,
+   "drafted": 1058
   },
   "Resident Evil": {
    "points": 0,
@@ -1304,8 +1266,8 @@
    "drafted": 121
   },
   "Rose": {
-   "points": 0,
-   "drafted": 650
+   "points": 20,
+   "drafted": 670
   },
   "Rose of Nevada": {
    "points": 0,
@@ -1357,14 +1319,14 @@
   },
   "Tangles": {
    "points": 0,
-   "drafted": 972
+   "drafted": 995
   },
   "Teenage Sex and Death at Camp Miasma": {
-   "points": 45,
+   "points": 100,
    "drafted": 1334
   },
   "Tender Loving Care": {
-   "points": 75,
+   "points": 105,
    "drafted": 1975
   },
   "Tenzing": {
@@ -1381,22 +1343,22 @@
   },
   "The Angry Birds Movie 3": {
    "points": 0,
-   "drafted": 1204
+   "drafted": 1252
   },
   "The Boy in the Iron Box": {
    "points": 0,
-   "drafted": 31
+   "drafted": 38
   },
   "The Bride!": {
    "points": 0,
    "drafted": 227
   },
   "The Cat in the Hat": {
-   "points": 57,
+   "points": 80,
    "drafted": 1552
   },
   "The Christophers": {
-   "points": 15,
+   "points": 25,
    "drafted": 229
   },
   "The Death of Robin Hood": {
@@ -1404,7 +1366,7 @@
    "drafted": 150
   },
   "The Debut": {
-   "points": 45,
+   "points": 100,
    "drafted": 6545
   },
   "The Devil Wears Prada 2": {
@@ -1424,23 +1386,23 @@
    "drafted": 210
   },
   "The Further Misadventures of Cliff Booth": {
-   "points": 0,
-   "drafted": 1868
+   "points": 19,
+   "drafted": 1869
   },
   "The Gallerist": {
    "points": 0,
-   "drafted": 571
+   "drafted": 592
   },
   "The History of Concrete": {
-   "points": 0,
+   "points": 10,
    "drafted": 2341
   },
   "The Housewife": {
    "points": 0,
-   "drafted": 221
+   "drafted": 233
   },
   "The Hunger Games: Sunrise on the Reaping": {
-   "points": 200,
+   "points": 401,
    "drafted": 8668
   },
   "The Incomer": {
@@ -1448,7 +1410,7 @@
    "drafted": 97
   },
   "The Invite": {
-   "points": 75,
+   "points": 170,
    "drafted": 6900
   },
   "The Last First: Winter K2": {
@@ -1465,7 +1427,7 @@
   },
   "The Man I Love": {
    "points": 0,
-   "drafted": 493
+   "drafted": 508
   },
   "The Mandalorian and Grogu": {
    "points": 0,
@@ -1484,11 +1446,11 @@
    "drafted": 166
   },
   "The Odyssey": {
-   "points": 30,
+   "points": 55,
    "drafted": 8174
   },
   "The Only Living Pickpocket in New York": {
-   "points": 34,
+   "points": 70,
    "drafted": 1432
   },
   "The Sheep Detectives": {
@@ -1513,7 +1475,7 @@
   },
   "The Unknown": {
    "points": 0,
-   "drafted": 104
+   "drafted": 112
   },
   "The Uprising": {
    "points": 0,
@@ -1536,11 +1498,11 @@
    "drafted": 40
   },
   "To Hold a Mountain": {
-   "points": 0,
-   "drafted": 431
+   "points": 5,
+   "drafted": 451
   },
   "Tony": {
-   "points": 15,
+   "points": 25,
    "drafted": 1405
   },
   "Toy Story 5": {
@@ -1548,12 +1510,12 @@
    "drafted": 1034
   },
   "Tuner": {
-   "points": 5,
+   "points": 15,
    "drafted": 220
   },
   "Tutu": {
    "points": 0,
-   "drafted": 300
+   "drafted": 313
   },
   "Unabomber": {
    "points": 0,
@@ -1564,12 +1526,12 @@
    "drafted": 209
   },
   "Union County": {
-   "points": 0,
+   "points": 25,
    "drafted": 102
   },
   "Union Town": {
    "points": 0,
-   "drafted": 1043
+   "drafted": 1070
   },
   "Verity": {
    "points": 136,
@@ -1581,42 +1543,42 @@
   },
   "Violent Night 2": {
    "points": 0,
-   "drafted": 411
+   "drafted": 439
   },
   "Way of the Warrior Kid": {
    "points": 0,
-   "drafted": 92
+   "drafted": 93
   },
   "Werwulf": {
    "points": 0,
-   "drafted": 3105
+   "drafted": 3143
   },
   "Whalefall": {
    "points": 17,
    "drafted": 1678
   },
   "Wicker": {
-   "points": 24,
+   "points": 39,
    "drafted": 4486
   },
   "Wild Horse Nine": {
-   "points": 72,
+   "points": 145,
    "drafted": 6326
   },
   "Wildwood": {
-   "points": 77,
+   "points": 90,
    "drafted": 5213
   },
   "Woman Unknown": {
    "points": 0,
-   "drafted": 220
+   "drafted": 223
   },
   "Wuthering Heights": {
    "points": 0,
    "drafted": 355
   },
   "You Can See Everything": {
-   "points": 178,
+   "points": 221,
    "drafted": 9513
   },
   "You, Me & Tuscany": {
@@ -1624,12 +1586,12 @@
    "drafted": 197
   },
   "Your Mother, Your Mother, Your Mother": {
-   "points": 40,
+   "points": 150,
    "drafted": 755
   },
   "Zero A.D.": {
    "points": 0,
-   "drafted": 195
+   "drafted": 203
   }
  }
 }
