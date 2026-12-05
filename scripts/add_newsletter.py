@@ -9,7 +9,8 @@ that link, extracts the editorial content, and stores it in the same shape the
 page already uses for web-published issues ({"tag", "html"} blocks).
 
 What gets dropped: the subscriber's own "Your Team" box, subscribe prompts, the
-Gold Rush promo and the footer. Tracking redirects are decoded to the real
+promos after the editorial (Gold Rush in the Oct-Nov 2026 template; Castmaster and
+the Vulture games from Dec 2026) and the footer. Tracking redirects are decoded to the real
 destination and the subscriber id (`ueid`/`uid`) is removed, so nothing that
 identifies the recipient ends up in the repo.
 
@@ -38,9 +39,15 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from update import DATA, clean_html, fetch  # noqa: E402
 
 BLOCK_RE = re.compile(r"<(h1|p|ul)\b[^>]*>(.*?)</\1>", re.S)
+# The editorial starts after the games line ("Vulture Daily Games: ..." until Nov 2026,
+# "Vulture Games: Castmaster | ..." from Dec 2026) and ends at the first promo heading.
+START_RE = re.compile(r"^Vulture (Daily )?Games\b")
 SKIP_SECTIONS = {"Your Team"}
-STOP_SECTIONS = {"Gold Rush"}
-SKIP_PARAS = re.compile(r"Subscribe now|View the MFL leaderboard here|^(WATCH|SIGN UP)$", re.I)
+STOP_RE = re.compile(r"^(Gold Rush|(More )?Vulture Games|Your Next Movie-Game Obsession|Never Miss a Game)\b")
+SKIP_PARAS = re.compile(r"Subscribe now|View the MFL leaderboard here|^(WATCH|SIGN UP|PLAY (NOW|DAILY|ANYTIME))$", re.I)
+# Backstop: never store footer text that names the subscriber, even if a later
+# template moves the stop heading.
+FOOTER_RE = re.compile(r"This email was sent to|unsubscribe|[\w.+-]+@[\w-]+\.[\w.]+", re.I)
 
 
 def text_of(fragment: str) -> str:
@@ -66,12 +73,12 @@ def parse(page: str) -> tuple[list[dict], dict | None]:
         if not text:
             continue
         if not started:
-            if text.startswith("Vulture Daily Games"):
+            if START_RE.match(text):
                 started = True
             continue
         if tag == "h1":
             section = text
-            if section in STOP_SECTIONS:
+            if STOP_RE.match(section):
                 break
             if section in SKIP_SECTIONS:
                 continue
@@ -81,7 +88,7 @@ def parse(page: str) -> tuple[list[dict], dict | None]:
             if team is None and "Display Name:" in text:
                 team = your_team(text)
             continue
-        if SKIP_PARAS.search(text):
+        if SKIP_PARAS.search(text) or FOOTER_RE.search(text):
             continue
         if tag == "ul":
             items = [tidy(li) for li in re.findall(r"<li\b[^>]*>(.*?)</li>", inner, re.S)]
